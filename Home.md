@@ -1,1 +1,1 @@
-Welcome to the DeluxeMenus wiki!
+# GUI Examples
