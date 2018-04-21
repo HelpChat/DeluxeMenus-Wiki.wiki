@@ -205,24 +205,24 @@ This tag defines what will be shown in the lore area of the item. You can use [p
 > - '[sound] SOUND'
 > - '[takemoney] #'
 > - '[close]'
-These tags are fairly self explanatory. Left_click_commands controls what happens if a player left clicks an item, and right_click_commands controls what happens if they right click the item. You can have as many lines as you want. Commands execute in order from top to bottom. There are several available types of commands. Here they are listed below (Be aware that all tags should have a space before the text or commands):
+These tags are fairly self explanatory. Left_click_commands controls what happens if a player left clicks an item, and right_click_commands controls what happens if they right click the item. You can have as many lines as you want. Commands execute in order from top to bottom. There are several available types of commands. Here they are listed below (Be aware that all tags should have a space before the text or commands):  
+
 | TAG | DESCRIPTION | EXAMPLE |
 | --- | --- | --- |
-| [player] | Executes a command as a player | [player] spawn |
-| [console] | Executes a command as the console | [console] say Hello |
-| [commandevent] | Executes a special command event like the ones used by MyCommand Aliases or DeluxeCommands | [commandevent] test |
-| [message] | Sends a message to the player. You can use placeholders and color/format codes here | [message] Hello |
-| [openguimenu] | Opens another GUI. Just add the correct menu title | [openguimenu] MenuName |
-| [connect] | Connects the player to a bungee server. Just add the correct server name | [connect] Prison |
-| [close] | Closes the currently open GUI | [close] |
-| [json] | Send a json message to the menu viewer | [json] |
-| [refresh] | Refresh items in the current menu view | [refresh] |
-| [broadcastsound] | Broadcast a sound to the server | [broadcastsound] NOTE_PLING |
-| [sound] - Play a sound for a the specific player | [sound] NOTE_PLING |
-| [takemoney] | Take amount of money from player (vault requirement) | [takemoney] 1377 |
-| <delay=(TIME IN TICKS)> | Sets a delay that the command event will be ran at (1 sec = 20 ticks)| [message] 10 seconds delay<delay=200> |
-| <chance=(CHANCE)> | set a chance to run the command | [message] The chance to get this message is 80% <chance=80.0> |
-
+| **[player]** | Executes a command as a player | [player] spawn |
+| **[console]** | Executes a command as the console | [console] say Hello |
+| **[commandevent]** | Executes a special command event like the ones used by MyCommand Aliases or DeluxeCommands | [commandevent] test |
+| **[message]** | Sends a message to the player. You can use placeholders and color/format codes here | [message] Hello |
+| **[openguimenu]** | Opens another GUI. Just add the correct menu title | [openguimenu] MenuName |
+| **[connect]** | Connects the player to a bungee server. Just add the correct server name | [connect] Prison |
+| **[close]** | Closes the currently open GUI | [close] |
+| **[json]** | Send a json message to the menu viewer | [json] |
+| **[refresh]** | Refresh items in the current menu view | [refresh] |
+| **[broadcastsound]** | Broadcast a sound to the server | [broadcastsound] NOTE_PLING |
+| **[sound]** | Play a sound for a the specific player | [sound] NOTE_PLING |
+| **[takemoney]** | Take amount of money from player (vault requirement) | [takemoney] 1377 |
+| **<delay=(TIME IN TICKS)>** | Sets a delay that the command event will be ran at (1 sec = 20 ticks)| [message] 10 seconds delay<delay=200> |
+| **<chance=(CHANCE)>** | set a chance to run the command | [message] The chance to get this message is 80% <chance=80.0> |
 > ```yaml
 > left_click_requirement: # or right_click_requirement: 
 >   requirements: 'EXPRESSION'
