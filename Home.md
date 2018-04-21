@@ -18,7 +18,7 @@ The page is divided into 2 sections, [**GUI**](https://github.com/help-chat/Delu
 | **COMMAND** | Replace this with the command you want without slash "/" |
 |  |  |
 
-***
+
 
 ## GUI
 > ```yaml
@@ -42,7 +42,40 @@ The page is divided into 2 sections, [**GUI**](https://github.com/help-chat/Delu
 >     size: #
 >     update_interval: #
 > ```
+**Note:** If you're using an external reference to a gui .yml file your configuration will start at the **menu_title:** option!
+
+***
+> ```yaml
+> menu_title: 'TEXT'
+> ```
+This is the menu title that is shown at the top of the open GUI. You can use color and formatting codes in this area. You can also use Placeholders in this title (Like %player_name%).
+
+> ```yaml
+> open_command: COMMAND
+> ```  
+This defines the command used to open the GUI. This needs to be **ONE** word.  
+
+> ```yaml
+> open_command:
+> - COMMAND
+> - COMMAND
+> ```
+This defines the command(s) used to open the GUI. It may contain more than one word.
+
+> ```yaml
+> open_requirement:
+>  requirements:
+>    <TEXT>:
+>      type: <type>
+> ```
+This will give you able to open the menu if you have for example a specific permission, amount of money, etc
+See this page for more information about it.
+
+
 ## Item
+
+
+
 ## Example GUI Menus
 - [**Mines Menu**](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/mines.yml)
 
