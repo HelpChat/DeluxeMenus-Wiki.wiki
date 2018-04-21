@@ -73,7 +73,7 @@ This option tells the plugin how large the inventory should be. **9, 18, 27, 36,
 > ```yaml
 > update_interval: #
 > ```
-This is for any items that use the update: tag (See [**Item**](https://github.com/help-chat/DeluxeMenus/wiki/Home#item) options). The number defines the amount of seconds between each refresh of the placeholders in an item lore/display name.
+This is for any items that use the update: tag (See [**Item**](https://github.com/help-chat/DeluxeMenus/wiki/item) options). The number defines the amount of seconds between each refresh of the placeholders in an item lore/display name.
 
 > ```yaml
 > items:
