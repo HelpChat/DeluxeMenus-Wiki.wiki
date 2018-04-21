@@ -1,6 +1,48 @@
 ## Options & Configurations
-### GUI
-### Items
+The page is divided into 2 sections, [**GUI**](https://github.com/help-chat/DeluxeMenus/wiki/Home#gui) options and then [**Item**](https://github.com/help-chat/DeluxeMenus/wiki/Home#item) options. GUI options are what comes first in the configuration, and the Item options are for any items defined underneath the **"items:"** section of the GUI config.
+
+- [Placeholders](https://www.spigotmc.org/wiki/placeholderapi-placeholders/)
+- [Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
+- [Enchantments](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) (Be aware that some enchantments are not available on some items.)
+- [Dye Colors](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html)
+- [Pattern Types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/banner/PatternType.html)
+- [Sound Types](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html) 
+
+|  |  |
+| --- | --- |
+| **TEXT** | Replace this with any text. Check the description to find out if you can use color/formatting codes. |
+| **BOOLEAN** | Replace this with true or false (If used with PlaceholderAPI for view_requirements this may be yes/no instead of true/false [This is the default configuration for PlaceholderAPI]). |
+| **EXPRESSION** | A java/placeholder expression/comparison. See this page for more information.  
+| **\#** | Replace this with a number. Check the description to see if there are limits. |
+| **SOUND** | Replace this with the sound name. |
+| **COMMAND** | Replace this with the command you want without slash "/" |
+|  |  |
+
+***
+
+## GUI
+> ```yaml
+> gui_menus:
+>   menuname:
+>     menu_title: 'TEXT'
+>     open_command: TEXT
+>     open_requirement: EXPRESSION
+>     open_commands:
+>     - '[player] COMMAND'
+>     - '[console] COMMAND'
+>     - '[commandevent] COMMAND'
+>     - '[message] TEXT'
+>     - '[openguimenu] MenuName'
+>     - '[connect] ServerName'
+>     - '[json] {"text":"message"}'
+>     - '[refresh]'
+>     - '[broadcastsound] SOUND'
+>     - '[sound] SOUND'
+>     - '[takemoney] #'
+>     size: #
+>     update_interval: #
+> ```
+## Item
 ## Example GUI Menus
 - [**Mines Menu**](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/mines.yml)
 
