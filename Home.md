@@ -214,7 +214,7 @@ These tags are fairly self explanatory. Left_click_commands controls what happen
 | [message] | Sends a message to the player. You can use placeholders and color/format codes here | [message] Hello |
 | [openguimenu] | Opens another GUI. Just add the correct menu title | [openguimenu] MenuName |
 | [connect] | Connects the player to a bungee server. Just add the correct server name | [connect] Prison |
-| [close] | Closes the currently open GUI | [close]
+| [close] | Closes the currently open GUI | [close] |
 | [json] | Send a json message to the menu viewer | [json] |
 | [refresh] | Refresh items in the current menu view | [refresh] |
 | [broadcastsound] | Broadcast a sound to the server | [broadcastsound] NOTE_PLING |
