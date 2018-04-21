@@ -1,4 +1,6 @@
 ## Options & Configurations
+### GUI
+### Items
 ## Example GUI Menus
 - [**Mines Menu**](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/mines.yml)
 
