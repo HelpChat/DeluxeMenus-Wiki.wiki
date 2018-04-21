@@ -42,16 +42,16 @@ In this example, we have 2 different servers on one BungeeCord: **vanilla** and 
 We are on the server **games** in this example.  
 
 If we now want, that the player should be able to connect to the server vanilla, we need to setup the right functions in the section **left_click_commands:**  
-In our example, we will first close the menu with *[close]**, send a message to the viewer of the menu with **[message]** and finally connect to the server with **[connect]**.
+In our example, we will first close the menu with **[close]**, send a message to the viewer of the menu with **[message]** and finally connect to the server with **[connect]**.  
 You can use the name of the server, that you set in the config of your BungeeCord.  
 
-To show, how many players are on the server vanilla, we will use the placeholder **%pinger_players_<ip>:<port>%**
+To show, how many players are on the server vanilla, we will use the placeholder **%pinger_players_<ip>:<port>%**  
 You can use the name you set in the config of the BungeeCord, or just use the IP with the port.  
-Please keep in mind, that the updateinterval of the pinger-placeholders are different from the other placeholder.
-To change the updateinterval, go to the PlaceholderAPI-folder and change the interval (default is 30) in the config.
+Please keep in mind, that the updateinterval of the pinger-placeholders are different from the other placeholder.  
+To change the updateinterval, go to the PlaceholderAPI-folder and change the interval (default is 30) in the config.  
 But what if the server is currently offline?  
 In this case, we can use a second item with a lower priority, that will be displayed, if the **view_requirement:** of the first item aren't true.  
-So now we can show a different item, if the server is offline. But we have still one problem. DeluxeMenu doesn't update the item by itself, if the view_requirement have changed (from Offline to Online).
+So now we can show a different item, if the server is offline. But we have still one problem. DeluxeMenu doesn't update the item by itself, if the view_requirement have changed (from Offline to Online).  
 We can fix that, by let the player execute **[refresh]**, if he clicks on the item.  
 
 The second item is easier. Because we are already connected, we just need to send a message.
