@@ -1,4 +1,3 @@
-## Item
 As a reminder, Here is what your syntax should look like with items. Be aware this varies depending on the amount of items and options:
 > ```yaml
 >    items:
