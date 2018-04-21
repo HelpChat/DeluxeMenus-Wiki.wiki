@@ -29,6 +29,7 @@ To make this work fine you have to download [PlaceholdersAPI](https://www.spigot
 > /papi reload
 
 
+
 - [**ServerSelector**](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/serverselector.yml)
 
 To make this work fine you have to download [PlaceholdersAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and download the Pinger and (optional) Server expansion using:
