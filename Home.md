@@ -56,3 +56,12 @@ We can fix that, by let the player execute **[refresh]**, if he clicks on the it
 
 The second item is easier. Because we are already connected, we just need to send a message.
 And we can show the amount of players on the server with the **%server_online%** placeholder.
+
+
+***
+
+- [**Store**](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/store.yml)
+
+To make this work fine you have to download [PlaceholdersAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and download the Player expansion using:
+> /papi ecloud download Player 
+> /papi reload 
