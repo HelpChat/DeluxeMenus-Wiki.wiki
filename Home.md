@@ -23,7 +23,7 @@ The page is divided into 2 sections, [**GUI**](https://github.com/help-chat/Delu
 
 Here I show a ranks example that was created by [@clip](https://github.com/extendedclip) and I am now bringing it live (with a few modest changes). This mines gui requires [EZRanksPro](https://www.spigotmc.org/resources/ezrankspro.10731/) in order to function properly, of course you can still edit what you need to. Hope you enjoy.
 
-To make this work fine you have to download [PlaceholdersAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and download the Player, EzRanksPro expansions using:
+To make this work fine you have to download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and download the Player, EzRanksPro expansions using:
 > /papi ecloud download Player  
 > /papi ecloud download EzRanksPro  
 > /papi reload  
@@ -32,7 +32,7 @@ To make this work fine you have to download [PlaceholdersAPI](https://www.spigot
 
 - [**ServerSelector**](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/serverselector.yml)
 
-To make this work fine you have to download [PlaceholdersAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and download the Pinger and (optional) Server expansion using:
+To make this work fine you have to download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and download the Pinger and (optional) Server expansion using:
 > /papi ecloud download Pinger  
 > /papi ecloud download Server  
 > /papi reload 
@@ -62,6 +62,6 @@ And we can show the amount of players on the server with the **%server_online%**
 
 - [**Store**](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/store.yml)
 
-To make this work fine you have to download [PlaceholdersAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and download the Player expansion using:
+To make this work fine you have to download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and download the Player expansion using:
 > /papi ecloud download Player 
 > /papi reload 
