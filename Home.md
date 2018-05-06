@@ -63,7 +63,9 @@ And we can show the amount of players on the server with the **%server_online%**
 - [**Store**](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/store.yml)
 
 To make this work fine you have to download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and download the Player expansion using:
-> /papi ecloud download Player 
+> /papi ecloud download Player  
+> /papi ecloud download TokenEnchant  
+> /papi ecloud download PlayerPoints  
 > /papi reload  
 - [x] **[Vault](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/store.yml#L4)**
 - [x] **[Token Enchant](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/store.yml#L38)**
