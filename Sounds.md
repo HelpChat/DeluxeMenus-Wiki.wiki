@@ -1,11 +1,11 @@
 ## 1.8 AND LOWER
 
-| BLOCKS | MOBS | PLAYER | ENVIROMENT | ITEMS | MISC |
+| MOBS | BLOCKS | PLAYER | ENVIROMENT | ITEMS | MISC |
 | --- | --- | --- | --- | --- | --- |
-| ANVIL_BREAK |  |  |  |  |  |
-| ANVIL_LAND |
-| ANVIL_USE |
-| CHEST_CLOSE |
+| BAT_DEATH | ANVIL_BREAK |  |  |  |  |  |
+| BAT_HURT | ANVIL_LAND |
+| BAT_IDLE | ANVIL_USE |
+| BAT_LOOP | CHEST_CLOSE |
 | CHEST_OPEN |
 | CLICK |
 | DOOR_CLOSE |
