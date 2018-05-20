@@ -37,7 +37,7 @@ This tag tells which item should have priority when in the same slot as another 
 > ```yaml
 > view_requirement: 'EXPRESSION'
 > ```
-This tag corresponds with the priority and slot tag. This feature give you able to view the item if player have for example a specific permission, amount of money, etc. See this page for more information about it.
+This tag corresponds with the priority and slot tag. This feature give you able to view the item if player have for example a specific permission, amount of money, etc. See [this page](https://github.com/help-chat/DeluxeMenus/wiki/View-&-Click-Requirement) for more information about it.
 
 > ```yaml
 > update: BOOLEAN # true or false
