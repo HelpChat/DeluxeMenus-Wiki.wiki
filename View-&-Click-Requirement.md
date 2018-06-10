@@ -29,7 +29,7 @@ Evaluates a javascript expression that must return true or false
 > expression: '%vault_eco_balance% >= 100'
 > ```
 ## **String contains**
-Checks, if string **\<input>** contains string **\<output>**
+Checks, if string **input:** contains string **<output:**
 > ```yaml
 > type: string contains
 > input: '%player_name%'
