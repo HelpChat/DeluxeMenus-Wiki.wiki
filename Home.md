@@ -70,3 +70,12 @@ To make this work fine you have to download [PlaceholderAPI](https://www.spigotm
 - [x] **[Vault](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/store.yml#L4)**
 - [x] **[Token Enchant](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/store.yml#L38)**
 - [x] **[Player Points](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/store.yml#L73)**
+
+
+***
+
+- [**Kits**](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/kits.yml)
+
+To make this work fine you have to download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/), [Essentials](https://ci.ender.zone/job/EssentialsX/lastSuccessfulBuild/) and download the Essentials expansion using:
+> /papi ecloud download Essentials    
+> /papi reload 
