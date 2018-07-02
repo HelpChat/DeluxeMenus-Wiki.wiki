@@ -1,10 +1,10 @@
 # Contents #
-- **[Options & Configurations](https://github.com/help-chat/DeluxeMenus/wiki#options--configurations)**
-  - [GUI](https://github.com/help-chat/DeluxeMenus/wiki/gui)
-  - [Item](https://github.com/help-chat/DeluxeMenus/wiki/item)
-  - [View & Click Req](https://github.com/help-chat/DeluxeMenus/wiki/View-&-Click-Requirement)
-- **[Example GUI Menus](https://github.com/help-chat/DeluxeMenus/wiki#example-gui-menus)**
-  - [Mines](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/mines.yml)
-  - [Store](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/store.yml)
-  - [Kits](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/kits.yml)
-  - [ServerSelector](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/serverselector.yml)
+- **[[Options & Configurations|home#options--configurations]]**
+  - [[GUI|gui]]
+  - [[Item|item]]
+  - [[View & Click Req.|view-and-click-requirement]]
+- **[[Example GUI Menus|home#example-gui-menus]]**
+  - [Mines](/help-chat/DeluxeMenus/blob/master/gui_menus/mines.yml)
+  - [Store](/help-chat/DeluxeMenus/blob/master/gui_menus/store.yml)
+  - [Kits](/help-chat/DeluxeMenus/blob/master/gui_menus/kits.yml)
+  - [ServerSelector](/help-chat/DeluxeMenus/blob/master/gui_menus/serverselector.yml)
