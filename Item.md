@@ -161,5 +161,5 @@ Those tags are used TOGETHER with a normal tag, to change the behaviour of the c
 >   - '[takemoney] #'
 >   - '[close]'
 > ```
-Checks a requirement using a java/placeholder expression/comparison using the same format as the [[view_requirement|#view-requirement]] tag. Except in this case the player can see the item, but it checks if he can left or right click it.  
+Checks a requirement using a java/placeholder expression/comparison using the same format as the [[view_requirement|Item#view-requirement]] tag. Except in this case the player can see the item, but it checks if he can left or right click it.  
 Deny commands are completely optional, but if you use them they work exactly the same as the normal left_click_commands tag and right_click_commands tag. If the requirement is met they will execute the commands defined under the left/right_click_commands. If the requirement is not met it will instead execute the deny commands (or no commands if you did not define any).
