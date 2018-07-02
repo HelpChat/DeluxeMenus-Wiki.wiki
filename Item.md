@@ -9,6 +9,24 @@ As a reminder, Here is what your syntax should look like with items. Be aware th
 If you want to use a number as name, make sure, to have it in `''` (Example: `'1':`).  
 Each item-name NEEDS to be unique! You can't have two items with the same name.
 
+## Navigation
+* [[Material|Item#material]]
+* [[Data|Item#data]]
+* [[Amount|Item#amount]]
+* [[Slot|Item#slot]]
+* [[Priority|Item#priority]]
+* [[View Requirement|Item#view-requirement]]
+* [[Update|Item#update]]
+* [[Banner Meta|Item#banner-meta]]
+* [[Enchantments|Item#enchantments]]
+* [[Hide Enchantments|Item#hide-enchantments]]
+* [[Hide Attributes|Item#hide-attributes]]
+* [[Hide Effects|Item#hide-effects]]
+* [[Display Name|Item#display-name]]
+* [[Lore|Item#lore]]
+* [[Left/Right click Commands|Item#leftright-click-commands]]
+* [[Left/Right click Requirements|Item#leftright-click-requirement]]
+
 ***
 ### Material
 > ```yaml
