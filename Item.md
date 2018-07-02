@@ -86,7 +86,7 @@ This tag will only be used if the material tag is set as a banner. It allows you
 > - enchantmentid;level
 > - enchantmentid;level
 > ```
-This tag is used to define [enchantments](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) on the item. Be aware that some items/blocks can not be enchanted, and others can only use certain enchantments. If you wish to hide the text and just have the effect you can use the **hide_enchantments: ** tag.
+This tag is used to define [enchantments](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) on the item. Be aware that some items/blocks can not be enchanted, and others can only use certain enchantments. If you wish to hide the text and just have the effect you can use the **hide_enchantments:** tag.
 
 ### Hide Enchantments
 > ```yaml
