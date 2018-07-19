@@ -1,3 +1,14 @@
+## Syntax
+This is the syntax for the requirement(s).  
+Replace `[yourRequirement]` with a own name and `[requirement]` with one of the requirements listed below.
+
+> ```yaml
+> view_requirement: # Can also be click or open_requirement
+>   requirements:
+>     [yourRequirement]:
+>       [requirement]
+> ```
+
 ## **Has permission** 
 Checks, if a user has a certain permission
 > ```yaml
