@@ -62,7 +62,7 @@ You can define multiple commands by putting each command on a seperate line.
 >      type: <type>
 > ```
 This will give you able to open the menu if you have for example a specific permission, amount of money, etc
-See this page for more information about it.
+See the [[open, view & click requirements|requirements]] page for more information about it.
 
 ****
 ### Open Commands
