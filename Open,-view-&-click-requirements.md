@@ -1,6 +1,7 @@
 ## Syntax
 This is the syntax for the requirement(s).  
-Replace `[yourRequirement]` with a own name and `[requirement]` with one of the requirements listed below.
+Replace `[yourRequirement]` with a own name and `[requirement]` with one of the requirements listed below.  
+Also make sure to use the right requirement (`view_requirement`, `click_requirement` or `open_requirement`) depending on where you want to use it.
 
 > ```yaml
 > view_requirement: # Can also be click or open_requirement
