@@ -1,3 +1,5 @@
+<!-- TITLE: Open, view and click requirements -->
+
 ## Syntax
 This is the syntax for the requirement(s).  
 Replace `[yourRequirement]` with a own name and `[requirement]` with one of the requirements listed below.  
