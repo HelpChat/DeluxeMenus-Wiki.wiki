@@ -49,3 +49,10 @@ Checks, if string **input:** contains string **output:**
 > input: '%player_name%'
 > output: 'A'
 > ```
+## **Comparators**
+Compares number values. Returns true or false. Checks if integer/placeholder **input:** is compared to integer/placeholder **output:**
+> ```yaml
+> type: (=, >, >=, <, <=, !=)
+> input: '17'
+> output: '100'
+> ```
