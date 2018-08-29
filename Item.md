@@ -63,7 +63,7 @@ This tag tells which item should have priority when in the same slot as another 
 > ```yaml
 > view_requirement: 'EXPRESSION'
 > ```
-This tag corresponds with the priority and slot tag. This feature give you able to view the item if player have for example a specific permission, amount of money, etc. See [[this page|View and Click Requirement]] for more information about it.
+This tag corresponds with the priority and slot tag. This feature give you able to view the item if player have for example a specific permission, amount of money, etc. See [[this page|Requirements]] for more information about it.
 
 ### Update
 > ```yaml
