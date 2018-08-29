@@ -3,7 +3,7 @@
 ## Syntax
 This is the syntax for the requirement(s).  
 Replace `[yourRequirement]` with a own name and `[requirement]` with one of the requirements listed below.  
-Also make sure to use the right requirement (`view_requirement`, `left_click_requirement`, 'right_click_requirement', or `open_requirement`) depending on where you want to use it.
+Also make sure to use the right requirement (`view_requirement`, `left_click_requirement`, `right_click_requirement`, or `open_requirement`) depending on where you want to use it.
 
 > ```yaml
 > view_requirement: # Can also be click or open_requirement
@@ -11,7 +11,15 @@ Also make sure to use the right requirement (`view_requirement`, `left_click_req
 >     [yourRequirement]:
 >       [requirement]
 > ```
-
+For `right/left_click_requirement` you can add `deny_commands:` so when the requirements aren't true it will run the commands under `deny_commands:`. deny commands can be any of [this](https://github.com/help-chat/DeluxeMenus/wiki/Item#leftright-click-commands).
+> ```yaml
+> left_click_requirement: # or right_click_requirement:
+>   requirements:
+>     [yourRequirement]:
+>       [requirement]
+>   deny_commands:
+>   - '[message] &cyou don''t have access for this item.'
+> ```
 ## **Has permission** 
 Checks, if a user has a certain permission
 > ```yaml
@@ -41,6 +49,20 @@ Evaluates a javascript expression that must return true or false
 > ```yaml
 > type: javascript
 > expression: '%vault_eco_balance% >= 100'
+> ```
+## **String equals**
+Checks, if string **input:** equals to string **output:**
+> ```yaml
+> type: string equals
+> input: '%player_name%'
+> output: 'aBooDyy'
+> ```
+## **String equals ignorecase**
+Checks, if string **input:** equals to string **output:** but it ignores case
+> ```yaml
+> type: string equals ignore case
+> input: '%player_name%'
+> output: 'aboodyy'
 > ```
 ## **String contains**
 Checks, if string **input:** contains string **output:**
