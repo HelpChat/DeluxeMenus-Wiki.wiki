@@ -50,7 +50,13 @@ This tag shows the number that will display beside an item (Like with a stack). 
 > ```yaml
 > slot: #
 > ```
-This tag tells which slot of the inventory the item should be in. Items can be put in the same slot, but you will need to use the priority and view_requirement tags to make them work properly. Remember that an inventory can have up to 54 slots, but the first position (from the top left) starts at 0. So, The 9th slot is actually slot 8. This is how minecraft has things setup, and we can not change it. Here is an image to help explain it:   
+To put the same item in multiple slots use this:
+> ```yaml
+> slots:
+> - #
+> - #
+> ```
+This tag tells which slot(s) of the inventory the item should be in. Items can be put in the same slot, but you will need to use the priority and view_requirement tags to make them work properly. Remember that an inventory can have up to 54 slots, but the first position (from the top left) starts at 0. So, The 9th slot is actually slot 8. This is how minecraft has things setup, and we can not change it. Here is an image to help explain it:   
 ![CHEST](https://i.imgur.com//lr41ykP.png)
 
 ### Priority
