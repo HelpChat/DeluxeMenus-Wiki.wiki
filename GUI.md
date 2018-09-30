@@ -20,7 +20,7 @@
 >     update_interval: #
 >     items:
 > ```
-**Note:** If you're using an external reference to a gui .yml file your configuration will start at the **menu_title:** option!
+**Note:** If you're using an external GUI-file (seperate .yml file) your configuration will start at the **menu_title:** option!
 
 ## Navigation
 * [[Menu Title|GUI#menu-title]]
