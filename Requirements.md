@@ -3,7 +3,7 @@
 ## Syntax
 This is the syntax for the requirement(s).  
 Replace `[yourRequirement]` with a own name and `[requirement]` with one of the requirements listed below.  
-Also make sure to use the right requirement (`view_requirement`, `left_click_requirement`, `right_click_requirement`, or `open_requirement`) depending on where you want to use it.
+Also make sure to use the right requirement (`view_requirement`, `left_click_requirement`, `right_click_requirement` or `open_requirement`) depending on where you want to use it.
 
 > ```yaml
 > view_requirement: # Can also be click or open_requirement
