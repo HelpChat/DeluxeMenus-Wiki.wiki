@@ -27,7 +27,15 @@ The page is divided into 2 sections, [**GUI**](https://github.com/help-chat/Delu
 | /dm open \<menu> \<player> | deluxemenus.open.others | no |
 
 ## Example GUI Menus
-- [**Mines**](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/mines.yml)
+- [**Kits**](/help-chat/DeluxeMenus/blob/master/gui_menus/kits.yml)
+
+To make this work fine you have to download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/), [Essentials](https://ci.ender.zone/job/EssentialsX/lastSuccessfulBuild/) and download the Essentials expansion using:
+> /papi ecloud download Essentials    
+> /papi reload 
+
+***
+
+- [**Mines**](/help-chat/DeluxeMenus/blob/master/gui_menus/mines.yml)
 
 Here I show a ranks example that was created by [@clip](https://github.com/extendedclip) and I am now bringing it live (with a few modest changes). This mines gui requires [EZRanksPro](https://www.spigotmc.org/resources/ezrankspro.10731/) in order to function properly, of course you can still edit what you need to. Hope you enjoy.
 
@@ -38,7 +46,7 @@ To make this work fine you have to download [PlaceholderAPI](https://www.spigotm
 
 ***
 
-- [**ServerSelector**](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/serverselector.yml)
+- [**Server Selector**](/help-chat/DeluxeMenus/blob/master/gui_menus/serverselector.yml)
 
 To make this work fine you have to download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and download the Pinger and (optional) Server expansion using:
 > /papi ecloud download Pinger  
@@ -68,7 +76,7 @@ And we can show the amount of players on the server with the **%server_online%**
 
 ***
 
-- [**Store**](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/store.yml)
+- [**Store**](/help-chat/DeluxeMenus/blob/master/gui_menus/store.yml)
 
 To make this work fine you have to download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and download the Player expansion using:
 > /papi ecloud download CheckItem # needed  
@@ -79,12 +87,3 @@ To make this work fine you have to download [PlaceholderAPI](https://www.spigotm
 - [x] **[Vault](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/store.yml#L4)**
 - [x] **[Token Enchant](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/store.yml#L38)**
 - [x] **[Player Points](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/store.yml#L73)**
-
-
-***
-
-- [**Kits**](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/kits.yml)
-
-To make this work fine you have to download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/), [Essentials](https://ci.ender.zone/job/EssentialsX/lastSuccessfulBuild/) and download the Essentials expansion using:
-> /papi ecloud download Essentials    
-> /papi reload 
