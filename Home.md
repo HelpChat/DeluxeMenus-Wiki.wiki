@@ -1,7 +1,7 @@
 ## Options & Configurations
 The page is divided into 2 sections, [**GUI**](https://github.com/help-chat/DeluxeMenus/wiki/gui) options and then [**Item**](https://github.com/help-chat/DeluxeMenus/wiki/item) options. GUI options are what comes first in the configuration, and the Item options are for any items defined underneath the **"items:"** section of the GUI config.
 
-- [Placeholders](help-chat/PlaceholderAPI/wiki/Placeholders)
+- [Placeholders](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders)
 - [Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 - [Enchantments](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) (Be aware that some enchantments are not available on some items.)
 - [Dye Colors](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html)
