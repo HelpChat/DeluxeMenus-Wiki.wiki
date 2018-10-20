@@ -4,7 +4,7 @@
   - [[Item|item]]
   - [[Requirements]]
 - **[[Example GUI Menus|home#example-gui-menus]]**
-  - [Mines](/help-chat/DeluxeMenus/blob/master/gui_menus/mines.yml)
-  - [Store](/help-chat/DeluxeMenus/blob/master/gui_menus/store.yml)
   - [Kits](/help-chat/DeluxeMenus/blob/master/gui_menus/kits.yml)
-  - [ServerSelector](/help-chat/DeluxeMenus/blob/master/gui_menus/serverselector.yml)
+  - [Mines](/help-chat/DeluxeMenus/blob/master/gui_menus/mines.yml)
+  - [Server Selector](/help-chat/DeluxeMenus/blob/master/gui_menus/serverselector.yml)
+  - [Store](/help-chat/DeluxeMenus/blob/master/gui_menus/store.yml)
