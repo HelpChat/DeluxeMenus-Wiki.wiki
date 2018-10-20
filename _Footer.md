@@ -1,4 +1,4 @@
-- [Placeholders](help-chat/PlaceholderAPI/wiki/Placeholders)
+- [Placeholders](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders)
 - [Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 - [Enchantments](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) (Be aware that some enchantments are not available on some items.)
 - [Dye Colors](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html)
