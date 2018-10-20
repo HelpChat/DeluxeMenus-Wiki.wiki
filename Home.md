@@ -8,7 +8,7 @@ The page is divided into 2 sections, [**GUI**](https://github.com/help-chat/Delu
 - [Pattern Types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/banner/PatternType.html)
 - [Sound Types](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html) 
 
-|  |  |
+| **Type** | **Description** |
 | --- | --- |
 | **TEXT** | Replace this with any text. Check the description to find out if you can use color/formatting codes. |
 | **BOOLEAN** | Replace this with true or false (If used with PlaceholderAPI for view_requirements this may be yes/no instead of true/false [This is the default configuration for PlaceholderAPI]). |
@@ -17,6 +17,14 @@ The page is divided into 2 sections, [**GUI**](https://github.com/help-chat/Delu
 | **SOUND** | Replace this with the sound name. |
 | **COMMAND** | Replace this with the command you want without slash "/" |
 |  |  |
+
+| **Command** | **Permission** | **Default** |
+| --- | --- | --- |
+| /dm | - | yes |
+| /dm open \<menu> | deluxemenus.open | yes |
+| /dm list | deluxemenus.list | no |
+| /dm reload | deluxemenus.reload | no |
+| /dm open \<menu> \<player> | deluxemenus.open.others | no |
 
 ## Example GUI Menus
 - [**Mines**](https://github.com/help-chat/DeluxeMenus/blob/master/gui_menus/mines.yml)
