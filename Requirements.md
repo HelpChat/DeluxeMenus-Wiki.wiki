@@ -74,7 +74,7 @@ Checks, if string **input:** contains string **output:**
 ## **Comparators**
 Compares number values. Returns true or false. Checks if integer/placeholder **input:** is compared to integer/placeholder **output:**
 > ```yaml
-> type: (=, >, >=, <, <=, !=)
+> type: (==, >, >=, <, <=, !=)
 > input: '17'
 > output: '100'
 > ```
