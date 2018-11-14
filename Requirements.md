@@ -2,21 +2,21 @@
 
 ## Syntax
 This is the syntax for the requirement(s).  
-Replace `[yourRequirement]` with a own name and `[requirement]` with one of the requirements listed below.  
+Replace `[requirement-type]` with one of the requirements listed below.  
 Also make sure to use the right requirement (`view_requirement`, `left_click_requirement`, `right_click_requirement` or `open_requirement`) depending on where you want to use it.
 
 > ```yaml
 > view_requirement: # Can also be click or open_requirement
 >   requirements:
->     [yourRequirement]:
->       [requirement]
+>     requirement_name: # Can be anything but it must be unique if you use more than 1 requirement
+>       [requirement-type]
 > ```
 For `right/left_click_requirement` you can add `deny_commands:` so when the requirements aren't true it will run the commands under `deny_commands:`. deny commands can be any of [this](https://github.com/help-chat/DeluxeMenus/wiki/Item#leftright-click-commands).
 > ```yaml
 > left_click_requirement: # or right_click_requirement:
 >   requirements:
->     [yourRequirement]:
->       [requirement]
+>     requirement_name: # Can be anything but it must be unique if you use more than 1 requirement
+>       [requirement-type]
 >   deny_commands:
 >   - '[message] &cyou don''t have access for this item.'
 > ```
