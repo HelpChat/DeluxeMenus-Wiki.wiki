@@ -46,6 +46,11 @@ This corresponds with the material tag. It simply defines the data for any block
 > ```
 This tag shows the number that will display beside an item (Like with a stack). This is useful for doing things like a lobby selector.
 
+> ```yaml
+> dynamic_amount: '%placeholder%'
+> ```
+to set the amount using a placeholder.
+
 ### Slot
 > ```yaml
 > slot: #
