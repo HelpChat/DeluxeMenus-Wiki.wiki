@@ -32,24 +32,33 @@ Each item-name NEEDS to be unique! You can't have two items with the same name.
 > ```yaml
 > material: TEXT
 > ```
-This option tells what material should be used for the item (The list of valid materials is available at the top of this page). This corresponds directly with the "data" tag (If you have something like potions or wool that have data). It can also interact with the "banner-meta" tag if you use a banner material. You can also use a player head by doing "head;username". The default config shows how you can use a player placeholder to create a dynamic item (head;%player_name%).
+This option tells what material should be used for the item (The list of valid materials is available at the top of this page). This corresponds directly with the "data" tag (If you have something like potions or wool that have data). It can also interact with the `banner-meta` tag if you use a banner material. You can also use a player head by doing `head;username`. The default config shows how you can use a player placeholder to create a dynamic item (`head;%player_name%`). Examples:  
+>`material: WOOL`  
+>`material: head;extended_clip`  
+>`material: head;%player_name%`  
+>`material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjIxNjY4ZWY3Y2I3OWRkOWMyMmNlM2QxZjNmNGNiNmUyNTU5ODkzYjZkZjRhNDY5NTE0ZTY2N2MxNmFhNCJ9fX0=` (The code afer `basehead-` can be found [here](https://minecraft-heads.com) on the `Value` field of each head)
+>`material: heads-123` (Require [EpicHeads](https://www.spigotmc.org/resources/13402/)) ![](https://img.shields.io/badge/Ver-1.10.2+-brightgreen.svg)  
+>`material: hdb-123` (Require [HeadDatabase](https://www.spigotmc.org/resources/14280/)) ![](https://img.shields.io/badge/Ver-1.9.2+-brightgreen.svg)  
+>`material: 'placeholder-%player_item_in_hand%'` (or any other placeholder) ![](https://img.shields.io/badge/Ver-1.10.4+-brightgreen.svg)  
 
 ### Data
 > ```yaml
 > data: #
 > ```
-This corresponds with the material tag. It simply defines the data for any block or item. Wool is the most common example. You will need to find the data number using a page like [this](https://minecraft.gamepedia.com/Data_values). However, Doing a simple google search, you should easily find data values for anything you need.
+This corresponds with the material tag. It simply defines the data for any block or item. Wool is the most common example. You will need to find the data number using a page like [this](https://minecraft.gamepedia.com/Data_values). However, Doing a simple google search, you should easily find data values for anything you need. Examples:  
+>`data: 1`  
+>`data: 'placeholder-%player_item_in_hand_data%'` (or any other placeholder) ![](https://img.shields.io/badge/Ver-1.10.4+-brightgreen.svg)  
 
 ### Amount
 > ```yaml
 > amount: #
 > ```
-This tag shows the number that will display beside an item (Like with a stack). This is useful for doing things like a lobby selector.
+This tag shows the number that will display beside an item (Like with a stack).
 
 > ```yaml
 > dynamic_amount: '%placeholder%'
 > ```
-to set the amount using a placeholder.
+To set the amount using a placeholder. This is useful for doing things like a lobby selector. [v1.6.0+](https://www.spigotmc.org/resources/11734/update?update=93497)
 
 ### Slot
 > ```yaml
