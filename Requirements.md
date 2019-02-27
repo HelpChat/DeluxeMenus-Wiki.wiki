@@ -21,18 +21,21 @@ For `right/left_click_requirement` you can add `deny_commands:` so when the requ
 >   deny_commands:
 >   - '[message] &cyou don''t have access for this item.'
 > ```
+
 ## **Has permission** 
 Checks, if a user has a certain permission
 > ```yaml
 > type: has permission
 > permission: your.permission.here
 > ```
+
 ## **Has money**
 Checks, if a player has enough money \([Vault](https://dev.bukkit.org/projects/vault) required)
 >```yaml
 > type: has money
 > amount: 100
 > ```
+
 ## **Has item**
 Checks, if a player has a certain item
 > ```yaml
@@ -45,12 +48,14 @@ Checks, if a player has a certain item
 > - 'Example lore 1'
 > - 'Example lore 2'
 > ```
+
 ## **Javascript**
 Evaluates a javascript expression that must return true or false
 > ```yaml
 > type: javascript
 > expression: '%vault_eco_balance% >= 100'
 > ```
+
 ## **String equals**
 Checks, if string **input:** equals to string **output:**
 > ```yaml
@@ -58,6 +63,7 @@ Checks, if string **input:** equals to string **output:**
 > input: '%player_name%'
 > output: 'aBooDyy'
 > ```
+
 ## **String equals ignorecase**
 Checks, if string **input:** equals to string **output:** but it ignores case
 > ```yaml
@@ -65,6 +71,7 @@ Checks, if string **input:** equals to string **output:** but it ignores case
 > input: '%player_name%'
 > output: 'aboodyy'
 > ```
+
 ## **String contains**
 Checks, if string **input:** contains string **output:**
 > ```yaml
