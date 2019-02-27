@@ -61,7 +61,7 @@ If we now want, that the player should be able to connect to the server vanilla,
 In our example, we will first close the menu with **[close]**, send a message to the viewer of the menu with **[message]** and finally connect to the server with **[connect]**.  
 You can use the name of the server, that you set in the config of your BungeeCord.  
 
-To show, how many players are on the server vanilla, we will use the placeholder **%pinger_players_<ip>:<port>%**  
+To show, how many players are on the server vanilla, we will use the placeholder **%pinger_players_\<ip>:\<port>%**  
 You can use the name you set in the config of the BungeeCord, or just use the IP with the port.  
 Please keep in mind, that the updateinterval of the pinger-placeholders are different from the other placeholder.  
 To change the updateinterval, go to the PlaceholderAPI-folder and change the interval (default is 30) in the config.  
