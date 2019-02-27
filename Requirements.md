@@ -30,7 +30,7 @@ Checks, if a user has a certain permission
 > ```
 
 ## **Has money**
-Checks, if a player has enough money \([Vault](https://dev.bukkit.org/projects/vault) required)
+Checks, if a player has enough money ([Vault](https://dev.bukkit.org/projects/vault) required)
 >```yaml
 > type: has money
 > amount: 100
@@ -57,7 +57,7 @@ Evaluates a javascript expression that must return true or false
 > ```
 
 ## **String equals**
-Checks, if string **input:** equals to string **output:**
+Checks, if string `input:` equals to string `output:`
 > ```yaml
 > type: string equals
 > input: '%player_name%'
@@ -65,7 +65,7 @@ Checks, if string **input:** equals to string **output:**
 > ```
 
 ## **String equals ignorecase**
-Checks, if string **input:** equals to string **output:** but it ignores case
+Checks, if string `input:` equals to string `output:` but it ignores case
 > ```yaml
 > type: string equals ignore case
 > input: '%player_name%'
@@ -73,7 +73,7 @@ Checks, if string **input:** equals to string **output:** but it ignores case
 > ```
 
 ## **String contains**
-Checks, if string **input:** contains string **output:**
+Checks, if string `input:` contains string `output:`
 > ```yaml
 > type: string contains
 > input: '%player_name%'
