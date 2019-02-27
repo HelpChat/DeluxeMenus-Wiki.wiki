@@ -11,7 +11,8 @@ Also make sure to use the right requirement (`view_requirement`, `left_click_req
 >     requirement_name: # Can be anything but it must be unique if you use more than 1 requirement
 >       [requirement-type]
 > ```
-For `right/left_click_requirement` you can add `deny_commands:` so when the requirements aren't true it will run the commands under `deny_commands:`. deny commands can be any of [this](https://github.com/help-chat/DeluxeMenus/wiki/Item#leftright-click-commands).
+
+For `right/left_click_requirement` you can add `deny_commands:` so when the requirements aren't true it will run the commands under `deny_commands:`. deny commands can be any of [[this|Item#normal-tags]].
 > ```yaml
 > left_click_requirement: # or right_click_requirement:
 >   requirements:
@@ -71,10 +72,21 @@ Checks, if string **input:** contains string **output:**
 > input: '%player_name%'
 > output: 'A'
 > ```
+
 ## **Comparators**
-Compares number values. Returns true or false. Checks if integer/placeholder **input:** is compared to integer/placeholder **output:**
+Compares `input:` with `output:` and returns true or false, depending on which type of comparison you choosed.
 > ```yaml
-> type: (==, >, >=, <, <=, !=)
+> type: (==, >=, <=, !=, >, <)
 > input: '17'
 > output: '100'
 > ```
+
+#### Available options
+| Option: | Description:                                            |
+| ------- | ------------------------------------------------------- |
+| `==`    | `input:` is equal as `output:`                          |
+| `>=`    | `input:` is equal or higher than `output:`              |
+| `<=`    | `input:` is equal or smaller than `output:`             |
+| `!=`    | `input:` is NOT equal to `output:` (Is higher or lower) |
+| `>`     | `input:` is higher than `output:`                       |
+| `<`     | `input:` is lower than `output:`                        |
