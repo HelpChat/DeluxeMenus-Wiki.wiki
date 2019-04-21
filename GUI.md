@@ -16,6 +16,7 @@
 >     - '[broadcastsound] SOUND'
 >     - '[sound] SOUND'
 >     - '[takemoney] #'
+>     inventory_type: 'TEXT'
 >     size: #
 >     update_interval: #
 >     items:
@@ -23,48 +24,48 @@
 **Note:** If you're using an external GUI-file (seperate .yml file) your configuration will start at the **menu_title:** option!
 
 ## Navigation
-* [[Menu Title|GUI#menu-title]]
-* [[Open Command|GUI#open-command]]
-* [[Open Requirement|GUI#open-requirement]]
-* [[Open Commands|GUI#open-command]] (This is different from *open command*)
-* [[Size|GUI#size]]
-* [[Update Interval|GUI#update-interval]]
-* [[Item|GUI#item]]
+* [Menu Title](#menu-title)
+* [Open Command](#open-command)
+* [Open Requirement](#open-requirement)
+* [Open Commands](#open-commands) (This is different from *open command*)
+* [Inventory Type](#inventory-type)
+* [Size](#size)
+* [Update Interval](#update-interval)
+* [Items](#items)
 
-****
+----
 ### Menu Title
 > ```yaml
 > menu_title: 'TEXT'
 > ```
 This is the menu title that is shown at the top of the open GUI. You can use color and formatting codes in this area. You can also use Placeholders in this title (Like %player_name%).
 
-****
+----
 ### Open Command
 > ```yaml
 > open_command: COMMAND
 > ```  
-This defines the command used to open the GUI. This needs to be **ONE** word.  
+This defines the command used to open the GUI. This can only be a single word (No commands with arguments).  
 
-You can define multiple commands by putting each command on a seperate line.  
-**Example**:
+You can define multiple commands by putting each command on a separate line.  
+**Example**:  
 > ```yaml
 > open_command:
 > - COMMAND
 > - COMMAND
 > ```
 
-****
+----
 ### Open Requirement
 > ```yaml
 > open_requirement:
 >  requirements:
 >    <TEXT>:
 >      type: <type>
-> ```
-This will give you able to open the menu if you have for example a specific permission, amount of money, etc
-See the [[open, view & click requirements|requirements]] page for more information about it.
+> ```  
+This allows you to restrict the inventory in a way to only let people open it, which match the defined [[requirements]].
 
-****
+----
 ### Open Commands
 > ```yaml
 > open_commands:
@@ -82,21 +83,37 @@ See the [[open, view & click requirements|requirements]] page for more informati
 > ```
 This will run the command(s) you set when player open the the menu.
 
-****
+----
+### Inventory Type
+> ```yaml
+> inventory_type: 'TEXT'
+> ```  
+This is optional.
+
+Allows you to define a different type of Inventory.  
+Supported types are `CHEST` (default), `ANVIL`, `DISPENSER`, `DROPPER`, `FURNACE`, `HOPPER` and `WORKBENCH`.
+
+**Important**: Only `CHEST` allows you to define a own [inventory size](#size). All other types have a set slot-size and format. 
+
+----
 ### Size
 > ```yaml
 > size: #
 > ```
-This option tells the plugin how large the inventory should be. **9, 18, 27, 36, 45, 54** are the **only** acceptable numbers here. Each one adds another line to the GUI.
+This option tells the plugin of how large the inventory should be.  
+The size can be a multiple of 9 (9, 18, 27, ...) and be a max size of 54.
 
-****
+This option is ignored if you use a different [Inventory Type](#inventory-type) that isn't `CHEST`.
+
+----
 ### Update Interval
 > ```yaml
 > update_interval: #
 > ```
-This is for any items that use the update: tag (See [**Item**](https://github.com/help-chat/DeluxeMenus/wiki/item) options). The number defines the amount of seconds between each refresh of the placeholders in an item lore/display name.
+This is for any items that use the update: tag (See [[Item]]). The number defines the delay (in seconds) between each refresh of the placeholders in an item's lore/display name.  
+Note that DeluxeMenus **won't** update the item itself (Change the item). This is only possible by executing a `[refresh]` command in the items [[left/right-click commands|Item#leftright-click-commands]].
 
-****
+----
 ### Items
 > ```yaml
 > items:
