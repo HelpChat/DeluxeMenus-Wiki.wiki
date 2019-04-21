@@ -8,7 +8,7 @@ Also make sure to use the right requirement (`view_requirement`, `left_click_req
 > ```yaml
 > view_requirement: # Can also be click or open_requirement
 >   requirements:
->     requirement_name: # Can be anything but it must be unique if you use more than 1 requirement
+>     requirement_name: # This must be unique.
 >       [requirement-type]
 > ```
 
@@ -16,7 +16,7 @@ For `right/left_click_requirement` you can add `deny_commands:` so when the requ
 > ```yaml
 > left_click_requirement: # or right_click_requirement:
 >   requirements:
->     requirement_name: # Can be anything but it must be unique if you use more than 1 requirement
+>     requirement_name: # This must be unique.
 >       [requirement-type]
 >   deny_commands:
 >   - '[message] &cyou don''t have access for this item.'
