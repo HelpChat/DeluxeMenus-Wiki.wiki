@@ -44,7 +44,7 @@ If even just one requirement isn't met, then the entire check returns false and 
 * [Has Item](#has-item)
 * [Javascript](#javascript)
 * [String Equals](#string-equals)
-* [String Equals Ignorecase](#string-equals-ignorecase)
+* [String Equals Ignore case](#string-equals-ignore-case)
 * [Comparators](#comparators)
 
 ----
@@ -95,7 +95,7 @@ Example: `%vault_eco_balance% >= 100`
 Checks if `input:` matches `output:` exactly (Including case).
 
 ----
-### **String equals ignorecase**
+### **String equals ignore case**
 > ```yaml
 > type: string equals ignore case
 > input: 'TEXT'
