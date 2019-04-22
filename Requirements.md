@@ -1,92 +1,118 @@
-<!-- TITLE: Requirements -->
-
-## Syntax
-This is the syntax for the requirement(s).  
-Replace `[requirement-type]` with one of the requirements listed below.  
-Also make sure to use the right requirement (`view_requirement`, `left_click_requirement`, `right_click_requirement` or `open_requirement`) depending on where you want to use it.
-
 > ```yaml
-> view_requirement: # Can also be click or open_requirement
+> # This option can also be:
+> # open_requirement
+> # left_click_requirement
+> # right_click_requirement
+> view_requirement:
 >   requirements:
->     requirement_name: # This must be unique.
+>     # You can define multiple requirements.
+>     # Each requiremnt needs a unique name.
+>     requirement_name:
 >       [requirement-type]
-> ```
-
-For `right/left_click_requirement` you can add `deny_commands:` so when the requirements aren't true it will run the commands under `deny_commands:`. deny commands can be any of [[this|Item#normal-tags]].
-> ```yaml
-> left_click_requirement: # or right_click_requirement:
->   requirements:
->     requirement_name: # This must be unique.
->       [requirement-type]
+>   # This can only be defined in open and
+>   # left/right_click_requirement
 >   deny_commands:
->   - '[message] &cyou don''t have access for this item.'
+>   - '[player] COMMAND'
+>   - '[console] COMMAND'
+>   - '[commandevent] COMMAND'
+>   - '[message] TEXT'
+>   - '[openguimenu] MenuName'
+>   - '[connect] ServerName'
+>   - '[json] {"text":"message"}'
+>   - '[refresh]'
+>   - '[broadcastsound] SOUND'
+>   - '[sound] SOUND'
+>   - '[takemoney] #'   
 > ```
 
-## **Has permission** 
-Checks, if a user has a certain permission
+Requirements allow you to restrict certain actions or even a entire menu and only allow certain players to see and/or use the menu.
+
+It depends completely on what type of requirement you use:
+* `open_requirement` defines requirements to open the menu.
+* `view_requirement` are requirements for seeing an item.
+* `right_click_requirement` is for when clicking an item. (To allow the execution of commands)
+* `left_click_requirement` is the same as `right_click_requirement` but for left clicking an item.
+
+You can define multiple requirements under `requirements:`  
+If even just one requirement isn't met, then the entire check returns false and denies view of the menu/item or execution of the command(s).
+
+> **Placeholders can be used in the requirements**
+
+## Navigation
+* [Has Permission](#has-permission)
+* [Has Money](#has-money)
+* [Has Item](#has-item)
+* [Javascript](#javascript)
+* [String Equals](#string-equals)
+* [String Equals Ignorecase](#string-equals-ignorecase)
+* [Comparators](#comparators)
+
+### **Has permission** 
 > ```yaml
 > type: has permission
-> permission: your.permission.here
+> permission: 'TEXT'
 > ```
+Checks if the player has the required permission.
 
-## **Has money**
-Checks, if a player has enough money ([Vault](https://dev.bukkit.org/projects/vault) required)
+### **Has money**
 >```yaml
 > type: has money
-> amount: 100
+> amount: #
 > ```
+Checks if the player has enough money ([Vault](https://www.spigotmc.org/resources/34315/) required)
 
-## **Has item**
-Checks, if a player has a certain item
+### **Has item**
 > ```yaml
 > type: has item
-> material: STONE
-> data: 1
-> amount: 32
-> name: 'Example name'
+> material: 'TEXT'
+> data: #
+> amount: #
+> name: 'TEXT'
 > lore:
-> - 'Example lore 1'
-> - 'Example lore 2'
+> - 'TEXT'
 > ```
+Checks if the player has a certain item in its inventory.
 
-## **Javascript**
-Evaluates a javascript expression that must return true or false
+### **Javascript**
 > ```yaml
 > type: javascript
-> expression: '%vault_eco_balance% >= 100'
+> expression: 'EXPRESSION'
 > ```
+Evaluates a javascript expression that must return true or false.  
+Example: `%vault_eco_balance% >= 100`
 
-## **String equals**
-Checks, if string `input:` equals to string `output:`
+### **String equals**
 > ```yaml
 > type: string equals
-> input: '%player_name%'
-> output: 'aBooDyy'
+> input: 'TEXT'
+> output: 'TEXT'
 > ```
+Checks if `input:` matches `output:` exactly (Including case).
 
-## **String equals ignorecase**
-Checks, if string `input:` equals to string `output:` but it ignores case
+### **String equals ignorecase**
 > ```yaml
 > type: string equals ignore case
-> input: '%player_name%'
-> output: 'aboodyy'
+> input: 'TEXT'
+> output: 'TEXT'
 > ```
+Same as [String Equals](#string-equals) but ignores the case.
 
-## **String contains**
-Checks, if string `input:` contains string `output:`
+### **String contains**
 > ```yaml
 > type: string contains
 > input: '%player_name%'
 > output: 'A'
 > ```
+Checks if `input:` contains `output:`.  
+For example: Checks if `This is a text` contains `is`.
 
-## **Comparators**
-Compares `input:` with `output:` and returns true or false, depending on which type of comparison you choosed.
+### **Comparators**
 > ```yaml
 > type: (==, >=, <=, !=, >, <)
-> input: '17'
-> output: '100'
+> input: #
+> output: #
 > ```
+Compares `input:` with `output:` and returns true or false depending on what type of comparason you choosed.
 
 #### Available options
 | Option: | Description:                                            |
