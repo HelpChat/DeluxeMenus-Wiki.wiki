@@ -47,6 +47,7 @@ If even just one requirement isn't met, then the entire check returns false and 
 * [String Equals Ignorecase](#string-equals-ignorecase)
 * [Comparators](#comparators)
 
+----
 ### **Has permission** 
 > ```yaml
 > type: has permission
@@ -54,6 +55,7 @@ If even just one requirement isn't met, then the entire check returns false and 
 > ```
 Checks if the player has the required permission.
 
+----
 ### **Has money**
 >```yaml
 > type: has money
@@ -61,6 +63,7 @@ Checks if the player has the required permission.
 > ```
 Checks if the player has enough money ([Vault](https://www.spigotmc.org/resources/34315/) required)
 
+----
 ### **Has item**
 > ```yaml
 > type: has item
@@ -73,6 +76,7 @@ Checks if the player has enough money ([Vault](https://www.spigotmc.org/resource
 > ```
 Checks if the player has a certain item in its inventory.
 
+----
 ### **Javascript**
 > ```yaml
 > type: javascript
@@ -81,6 +85,7 @@ Checks if the player has a certain item in its inventory.
 Evaluates a javascript expression that must return true or false.  
 Example: `%vault_eco_balance% >= 100`
 
+----
 ### **String equals**
 > ```yaml
 > type: string equals
@@ -89,6 +94,7 @@ Example: `%vault_eco_balance% >= 100`
 > ```
 Checks if `input:` matches `output:` exactly (Including case).
 
+----
 ### **String equals ignorecase**
 > ```yaml
 > type: string equals ignore case
@@ -97,6 +103,7 @@ Checks if `input:` matches `output:` exactly (Including case).
 > ```
 Same as [String Equals](#string-equals) but ignores the case.
 
+----
 ### **String contains**
 > ```yaml
 > type: string contains
@@ -106,6 +113,7 @@ Same as [String Equals](#string-equals) but ignores the case.
 Checks if `input:` contains `output:`.  
 For example: Checks if `This is a text` contains `is`.
 
+----
 ### **Comparators**
 > ```yaml
 > type: (==, >=, <=, !=, >, <)
