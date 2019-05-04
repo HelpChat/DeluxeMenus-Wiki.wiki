@@ -1,11 +1,11 @@
 ## Options & Configurations
 The page is divided into 2 sections, [**GUI**](https://github.com/help-chat/DeluxeMenus/wiki/gui) options and then [**Item**](https://github.com/help-chat/DeluxeMenus/wiki/item) options. GUI options are what comes first in the configuration, and the Item options are for any items defined underneath the **"items:"** section of the GUI config.
 
-- [Placeholders](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders)
-- [Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
-- [Enchantments](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) (Be aware that some enchantments are not available on some items.)
-- [Dye Colors](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html)
-- [Pattern Types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/banner/PatternType.html)
+- [Placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders)
+- [Materials](https://helpch.at/docs/1.12.2/org/bukkit/Material.html)
+- [Enchantments](https://helpch.at/docs/1.12.2/org/bukkit/enchantments/Enchantment.html) (Be aware that some enchantments are not available on some items.)
+- [Dye Colors](https://helpch.at/docs/1.12.2/org/bukkit/DyeColor.html)
+- [Pattern Types](https://helpch.at/docs/1.12.2/org/bukkit/block/banner/PatternType.html)
 - [Sound Types](https://gist.github.com/Andre601/1ab3b4fabd0010ae241156333491c379) 
 
 | **Type** | **Description** |
