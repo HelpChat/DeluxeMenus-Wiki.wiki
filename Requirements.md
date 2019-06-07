@@ -97,7 +97,7 @@ Checks if `input:` matches `output:` exactly (Including case).
 ----
 ### **String equals ignore case**
 > ```yaml
-> type: string equals ignore case
+> type: string equals ignorecase
 > input: 'TEXT'
 > output: 'TEXT'
 > ```
