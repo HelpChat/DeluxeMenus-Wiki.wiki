@@ -2,7 +2,11 @@
 The page is divided into 2 sections, [**GUI**](https://github.com/help-chat/DeluxeMenus/wiki/gui) options and then [**Item**](https://github.com/help-chat/DeluxeMenus/wiki/item) options. GUI options are what comes first in the configuration, and the Item options are for any items defined underneath the **"items:"** section of the GUI config.
 
 - [Placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders)
-- [Materials](https://helpch.at/docs/1.12.2/org/bukkit/Material.html)
+- Materials:
+  - [1.8.8](https://helpch.at/docs/1.8.8/org/bukkit/Material.html)
+  - [1.12.2](https://helpch.at/docs/1.12.2/org/bukkit/Material.html)
+  - [1.13.2](https://helpch.at/docs/1.13.2/org/bukkit/Material.html)
+  - [Latest](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
 - [Enchantments](https://helpch.at/docs/1.12.2/org/bukkit/enchantments/Enchantment.html) (Be aware that some enchantments are not available on some items.)
 - [Dye Colors](https://helpch.at/docs/1.12.2/org/bukkit/DyeColor.html)
 - [Pattern Types](https://helpch.at/docs/1.12.2/org/bukkit/block/banner/PatternType.html)
