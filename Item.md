@@ -9,11 +9,13 @@
 [1.9.2+]: https://img.shields.io/badge/Ver-1.9.2+-brightgreen.svg
 [1.10.2+]: https://img.shields.io/badge/Ver-1.10.2+-brightgreen.svg
 [1.10.4+]: https://img.shields.io/badge/Ver-1.10.4+-brightgreen.svg
+[1.11.0+]: https://img.shields.io/badge/Ver-1.11.0+-brightgreen.svg
 
 [1.6.0 update]: https://www.spigotmc.org/resources/11734/update?update=93497
 [1.9.2 update]: https://www.spigotmc.org/resources/11734/update?update=174476
 [1.10.2 update]: https://www.spigotmc.org/resources/11734/update?update=192553
 [1.10.4 update]: https://www.spigotmc.org/resources/11734/update?update=221012
+[1.11.0 update]: https://www.spigotmc.org/resources/11734/update?update=279055
 
 [dye colors]: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html
 [pattern types]: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/banner/PatternType.html
@@ -35,6 +37,7 @@ Each item-name NEEDS to be unique! You can't have two items with the same name.
 * [[Data|Item#data]]
 * [[Amount|Item#amount]]
 * [[Dynamic_amount|Item#dynamic_amount]]
+* [[RGB|Item#rgb]]
 * [[Slot|Item#slot]]
 * [[Priority|Item#priority]]
 * [[View Requirement|Item#view-requirement]]
@@ -67,9 +70,10 @@ This option tells what material should be used for the item (The list of valid m
 > ```yaml
 > data: #
 > ```
-This corresponds with the material tag. It simply defines the data for any block or item. Wool is the most common example. You will need to find the data number using a page like [this][gamepedia]. However, Doing a simple google search, you should easily find data values for anything you need. Examples:  
+This corresponds with the material tag. It simply defines the data for any block or defines the damage value of an item. Wool is the most common example. You will need to find the data number using a page like [this][gamepedia]. However, Doing a simple google search, you should easily find data values for anything you need. Examples:  
 >`data: 1`  
 >`data: 'placeholder-%player_item_in_hand_data%'` (or any other placeholder that returns a valid number) [![1.10.4+]][1.10.4 update]
+This option is used in MC version 1.13+ to defines the damage value ONLY.
 
 ### Amount
 > ```yaml
@@ -82,6 +86,18 @@ This tag defines the amount of the item (for example 32)
 > dynamic_amount: '%placeholder%'
 > ```
 To set the amount using a placeholder. This is useful for doing things like a lobby selector. [![1.6.0+]][1.6.0 update]
+
+### RGB
+> ```yaml
+> rgb: #,#,#
+> ```
+To set the RGB (Red, Green, Blue) to a leather armor. [![1.11.0+]][1.11.0 update]
+
+For example:
+
+> `rgb: 38,192,210`
+> 
+> ![Image of what will be displayed](https://img.aboodyy.net/19.06.19_01-07.png)
 
 ### Slot
 > ```yaml
