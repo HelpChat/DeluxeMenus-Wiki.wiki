@@ -49,8 +49,8 @@ Each item-name NEEDS to be unique! You can't have two items with the same name.
 * [[Hide Effects|Item#hide-effects]]
 * [[Display Name|Item#display-name]]
 * [[Lore|Item#lore]]
-* [[Left/Right click Commands|Item#leftright-click-commands]]
-* [[Left/Right click Requirements|Item#leftright-click-requirement]]
+* [[(Shift) Left/Middle/Right click Commands|Item#shift-leftmiddleright-click-commands]]
+* [[(Shift) Left/Middle/Right click Requirements|Item#shift-leftmiddleright-click-requirement]]
 
 ***
 ### Material
@@ -185,9 +185,13 @@ This tag will be the display name for the item. You can use [placeholders] and c
 > ```
 This tag defines what will be shown in the lore area of the item. You can use [placeholders] and color/format codes in this area. You can add as many lines as minecraft allows.
 
-### Left/Right click Commands
+### (Shift) Left/Middle/Right click Commands
 > ```yaml
-> left_click_commands: # or right_click_commands:
+> # left_click_commands: or
+> # right_click_commands: or
+> # middle_click_commands: or
+> # shift_left_click_commands: or
+> shift_right_click_commands:
 > - '[player] COMMAND'
 > - '[console] COMMAND'
 > - '[commandevent] COMMAND'
@@ -200,7 +204,7 @@ This tag defines what will be shown in the lore area of the item. You can use [p
 > - '[broadcastsound] SOUND'
 > - '[sound] SOUND'
 > - '[takemoney] #'
-These tags are fairly self explanatory. Left_click_commands controls what happens if a player left clicks an item, and right_click_commands controls what happens if they right click the item. You can have as many lines as you want. Commands execute in order from top to bottom. There are several available types of commands. Here they are listed below (Be aware that all tags should have a space before the text or commands):  
+These tags are fairly self explanatory. left_click_commands controls what happens if a player left clicks an item, and right_click_commands controls what happens if they right click the item, and middle_click_commands controls what happens if they click the middle button on the mouse, and shift_left_click_commands controls what happens if they left click with clicking shift key, and shift_right_click_commands controls what happens if they right click with clicking shift key. You can have as many lines as you want. Commands execute in order from top to bottom. There are several available types of commands. Here they are listed below (Be aware that all tags should have a space before the text or commands):  
 
 #### Normal tags
 | Tag                        | Description                                                                         |
@@ -226,9 +230,13 @@ Those tags are used TOGETHER with a normal tag, to change the behaviour of the c
 | `<delay=<time>>`    | Sets a delay (in ticks) after which the action will be executed. |
 | `<chance=<chance>>` | set a chance to run the command.                                 |
 
-### Left/Right click Requirement
+### (Shift) Left/Middle/Right click Requirement
 > ```yaml
-> left_click_requirement: # or right_click_requirement: 
+> # left_click_requirement: or
+> # right_click_requirement: or
+> # middle_click_requirement: or
+> # shift_left_click_requirement: or
+> shift_right_click_requirement:
 >   requirements: 'EXPRESSION'
 >   deny_commands:
 >   - '[player] COMMAND'
@@ -244,5 +252,5 @@ Those tags are used TOGETHER with a normal tag, to change the behaviour of the c
 >   - '[sound] SOUND'
 >   - '[takemoney] #'
 > ```
-Checks a requirement using a java/placeholder expression/comparison using the same format as the [[view_requirement|Item#view-requirement]] tag. Except in this case the player can see the item, but it checks if he can left or right click it.  
-Deny commands are completely optional, but if you use them they work exactly the same as the normal left_click_commands and right_click_commands tag. If the requirement is met they will execute the commands defined under the left/right_click_commands. If the requirement is not met it will instead execute the deny commands (or no commands if you did not define any).
+Checks a requirement using a java/placeholder expression/comparison using the same format as the [[view_requirement|Item#view-requirement]] tag. Except in this case the player can see the item, but it checks if (s)he can left, middle, right, shift + left or shift + right click it.  
+Deny commands are completely optional, but if you use them they work exactly the same as the normal (shift_)left_click_commands, middle_click_commands and (shift_)right_click_commands tag. If the requirement is met they will execute the commands defined under the (shift_)left/middle/right_click_commands. If the requirement is not met it will instead execute the deny commands (or no commands if you did not define any).
