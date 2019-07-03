@@ -110,7 +110,7 @@ This option is ignored if you use a different [Inventory Type](#inventory-type) 
 > ```yaml
 > update_interval: #
 > ```
-This is for any items that use the update: tag (See [[Item]]). The number defines the delay (in seconds) between each refresh of the placeholders in an item's lore/display name.  
+This is for any items that use the update: tag (See [[Item|Item#update]]). The number defines the delay (in seconds) between each refresh of the placeholders in an item's lore/display name.  
 Note that DeluxeMenus **won't** update the item itself (Change the item). This is only possible by executing a `[refresh]` command in the items [[left/right-click commands|Item#leftright-click-commands]].
 
 ----
