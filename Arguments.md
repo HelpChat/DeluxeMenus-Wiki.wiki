@@ -7,6 +7,7 @@
 The keys in this config section are the placeholders and will be parsed when using for example `{target}` (the value in the config section will indicate how many words the {target} placeholder will require).
 In the example below we can use "/punish <target> <time> <reason>" and there must be at least 3 arguments after open command. 
 Setting a value of an argument key to `-1` allows every arg to be included in that "arg". 
+
 **NOTE**: The `-1` can only be used as the last "arg" in your arg list in the config which means the arg spans from the start of the "reason" until the end of the string provided. 
 If you want the reason to only contain a specific amount of words change the value to: `reason: 1` (reason will be 1 word), `reason: 2` (reason will be 2 words).
 
