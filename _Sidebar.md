@@ -3,6 +3,7 @@
   - [[GUI|gui]]
   - [[Item|item]]
   - [[Requirements]]
+  - [[Args]]
 - **[[Example GUI Menus|home#example-gui-menus]]**
   - [Kits](/help-chat/DeluxeMenus/blob/master/gui_menus/kits.yml)
   - [Mines](/help-chat/DeluxeMenus/blob/master/gui_menus/mines.yml)
