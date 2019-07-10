@@ -8,7 +8,7 @@ The keys in this config section are the placeholders and will be parsed when usi
 In the example below we can use "/punish <target> <time> <reason>" and there must be at least 3 arguments after open command. 
 Setting a value of an argument key to `-1` allows every arg to be included in that "arg".
 
-[Args Command](https://imgur.com/OfRlmYz)
+`/punish HelpChat 15min Example`
 
 `Target = HelpChat`
 `Time = 15min`
@@ -23,7 +23,6 @@ If you add this "args" option to a menu, the menu will not open if the required 
 > ```yaml
 > args_usage_message: "/punish <player> <time> <reason>"
 > ```
-[Args Usage Message](https://imgur.com/87keu1T)
 
 From here, you can use the new "arg" placeholders in any of your "click commands".
 
@@ -53,4 +52,4 @@ From here, you can use the new "arg" placeholders in any of your "click commands
 >     - '[broadcast] &b{target}&7 has been warned for&8: &b{reason}'
 > ```
 
-[Punishment Menu](https://imgur.com/bMfHulR)
+![Punishment Menu](https://imgur.com/VlrgkPK.png)
