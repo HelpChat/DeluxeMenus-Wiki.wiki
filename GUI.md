@@ -30,8 +30,10 @@
 * [Open Commands](#open-commands) (This is different from *open command*)
 * [Inventory Type](#inventory-type)
 * [Size](#size)
+* [Args](#args) (This section is optional)
 * [Update Interval](#update-interval)
 * [Items](#items)
+
 
 ----
 ### Menu Title
