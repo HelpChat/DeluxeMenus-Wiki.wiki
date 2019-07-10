@@ -7,7 +7,9 @@
 The keys in this config section are the placeholders and will be parsed when using for example `{target}` (the value in the config section will indicate how many words the {target} placeholder will require).
 In the example below we can use "/punish <target> <time> <reason>" and there must be at least 3 arguments after open command. 
 Setting a value of an argument key to `-1` allows every arg to be included in that "arg".
+
 [Args Command](https://imgur.com/OfRlmYz)
+
 `Target = HelpChat`
 `Time = 15min`
 `Reason = Example`
