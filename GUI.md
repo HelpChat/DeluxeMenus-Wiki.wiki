@@ -122,7 +122,7 @@ This should only be set when using the arguments, if you are not using the argum
 > {time}
 > {reason}
 > ```
-you should not include it. Arguments can be used to make custom displayable information menus for players. See the [[Args]] page for more information.
+you should not include it. Arguments can be used to make custom displayable information menus for players. See the [[Arguments]] page for more information.
 
 ----
 ### Update Interval
