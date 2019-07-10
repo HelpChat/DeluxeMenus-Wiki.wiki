@@ -104,6 +104,23 @@ This option tells the plugin of how large the inventory should be.
 The size can be a multiple of 9 (9, 18, 27, ...) and be a max size of 54.
 
 This option is ignored if you use a different [Inventory Type](#inventory-type) that isn't `CHEST`.
+----
+
+### Args
+> ```yaml 
+> args:
+>   target: 1
+>   time: 1
+>   reason: -1
+> args_usage_message: "Incorrect Usage! Usage:"
+> ```
+This should only be set when using the arguments, if you are not using the arguments in your menu:
+> ```yaml
+> {target}
+> {time}
+> {reason}
+> ```
+you should not include it. Arguments can be used to make custom displayable information menus for players. See the [[Args]] page for more information.
 
 ----
 ### Update Interval
@@ -120,20 +137,3 @@ Note that DeluxeMenus **won't** update the item itself (Change the item). This i
 > ```
 This line should be left as is. It is merely telling the plugin you are about to begin defining items.  
 See the [[Item]] page for more information.
-
-----
-### Args
-> ```yaml 
-> args:
->   target: 1
->   time: 1
->   reason: -1
-> args_usage_message: "Incorrect Usage! Usage:"
-> ```
-This should only be set when using the arguments, if you are not using the arguments in your menu:
-> ```yaml
-> {target}
-> {time}
-> {reason}
-> ```
-you should not include it. Arguments can be used to make custom displayable information menus for players. See the [[Args]] page for more information.
