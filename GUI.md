@@ -120,3 +120,20 @@ Note that DeluxeMenus **won't** update the item itself (Change the item). This i
 > ```
 This line should be left as is. It is merely telling the plugin you are about to begin defining items.  
 See the [[Item]] page for more information.
+
+----
+### Args
+> ```yaml 
+> args:
+>   target: 1
+>   time: 1
+>   reason: -1
+> args_usage_message: "Incorrect Usage! Usage:"
+> ```
+This should only be set when using the arguments, if you are not using the arguments in your menu:
+> ```yaml
+> {target}
+> {time}
+> {reason}
+> ```
+you should not include it. Arguments can be used to make custom displayable information menus for players. See the [[Args]] page for more information.
