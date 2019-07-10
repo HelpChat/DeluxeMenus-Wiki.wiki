@@ -19,4 +19,24 @@ If you add this "args" option to a menu, the menu will not open if the required 
 
 From here, you can use the new "arg" placeholders in any of your "click commands".
 
-**NOTE**: As of right now arg placeholders are not parsed in requirements. The only place they are parsed are in *material, display_name, lore and "click command*
+**NOTE**: As of right now arg placeholders are not parsed in requirements. The only place they are parsed are in *material, display_name, lore* and *"click command*
+
+**Example:** (Punishment menu)
+> ```yaml
+> items:
+>   '1':
+>     material: barrier
+>     slot: 0
+>     display_name: '&cMute {target}'
+>     lore:
+>     - '&aClick to mute {target} for {time}'
+>     - '&aReason for mute: {reason}'
+>     left_click_commands:
+>     - '[player] mute {target} {time}'
+>     - '[message] {target} being muted for {time} for: {reason}'
+>     - '[close]'
+>     right_click_commands:
+>     - '[player] mute {target} {time}'
+>     - '[message] {target} being muted for {time} for: {reason}'
+>     - '[close]'
+> ```
