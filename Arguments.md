@@ -26,7 +26,7 @@ If you add this "args" option to a menu, the menu will not open if the required 
 
 From here, you can use the new "arg" placeholders in any of your "click commands".
 
-**NOTE**: As of right now arg placeholders are not parsed in requirements. The only place they are parsed are in *material, display_name, lore* and *"click command*
+**NOTE**: As of right now arg placeholders are not parsed in requirements. The only place they are parsed are in *material, display_name, lore* and *"click command"*
 
 **Example:** (Punishment menu)
 > ```yaml
