@@ -25,18 +25,23 @@ From here, you can use the new "arg" placeholders in any of your "click commands
 > ```yaml
 > items:
 >   '1':
->     material: barrier
->     slot: 0
->     display_name: '&cMute {target}'
+>     material: Barrier
+>     amount: 1
+>     slot: 11
+>     display_name: '&8&l> &aMute'
 >     lore:
->     - '&aClick to mute {target} for {time}'
->     - '&aReason for mute: {reason}'
+>     - '&r'
+>     - '&8» &bTarget&8: &7{target}'
+>     - '&8» &bTime&8: &7{time}'
+>     - '&8» &bPunishment&8: &7{reason}'
+>     - '&r'
 >     left_click_commands:
->     - '[player] mute {target} {time}'
->     - '[message] {target} being muted for {time} for: {reason}'
+>     - '[player] warn {target} {reason}'
 >     - '[close]'
+>     - '[broadcast] &b{target}&7 has been warned for&8: &b{reason}'
 >     right_click_commands:
->     - '[player] mute {target} {time}'
->     - '[message] {target} being muted for {time} for: {reason}'
+>     - '[player] warn {target} {reason}'
 >     - '[close]'
+>     - '[broadcast] &b{target}&7 has been warned for&8: &b{reason}'
 > ```
+
