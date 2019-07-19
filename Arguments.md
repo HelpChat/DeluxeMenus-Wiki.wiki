@@ -24,6 +24,20 @@ If you add this "args" option to a menu, the menu will not open if the required 
 > args_usage_message: "/punish <player> <time> <reason>"
 > ```
 
+The "args" section of the menu should be placed in the "menu-defining" section:
+> ```yaml
+> menu_title: '<name>'
+> open_command: <command>
+> size: #
+> args:
+>   target: 1
+>   time: 1
+>   reason: -1
+> args_usage_message: "/punish <player> <time> <reason>"
+> items:
+> ```
+
+
 From here, you can use the new "arg" placeholders in any of your "click commands".
 
 **NOTE**: As of right now arg placeholders are not parsed in requirements. The only place they are parsed are in *material, display_name, lore* and *"click command"*
