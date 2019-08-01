@@ -41,6 +41,16 @@ The "args" section of the menu should be placed in the "menu-defining" section:
 > items:
 > ```
 
+Due to how arguments are parsed means you can have unlimited amount of them, to achieve this just add the argument you want to your args section of the menu and use that argument wherever you want in your menu. 
+**NOTE** By adding new arguments to the menu **-1** should always be the last argument
+> ```
+> args:
+>   target: 1
+>   time: 1
+>   reason: 1 (Using spaces in your reason will not work with this example)
+>   silent: 1
+> ```
+Your new argument now being `{silent}`
 
 From here, you can use the new "arg" placeholders in any of your "click commands".
 
