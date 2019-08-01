@@ -1,5 +1,8 @@
-"Arguments" are a customization option which you can use within your menus, meaning it allows you to use specific "args" from a set command in that menu
-This feature was added in update **[1.12](https://www.spigotmc.org/resources/deluxemenus.11734/update?update=285768)** meaning they are only available on MC versions **1.12 and above**
+[1.12.0+]: https://img.shields.io/badge/Ver-1.12.0+-brightgreen.svg
+
+[1.12.0 update]: https://www.spigotmc.org/resources/11734/update?update=285768
+
+"Arguments" are a customization option which you can use within your menus, meaning it allows you to use specific "args" from a set command in that menu. [![1.12.0+]][1.12.0 update] 
 
 > ```yaml
 > args:
@@ -7,28 +10,29 @@ This feature was added in update **[1.12](https://www.spigotmc.org/resources/del
 >   time: 1
 >   reason: -1
 > ```
-The keys in this config section are the placeholders and will be parsed when using for example `{target}` (the value in the config section will indicate how many words the {target} placeholder will require).
-In the example below we can use "/punish <target> <time> <reason>" and there must be at least 3 arguments after open command. 
-Setting a value of an argument key to `-1` allows every arg to be included in that "arg".
+The keys in this config section are the placeholders and will be parsed when using for example `{target}` (the value in the config section will indicate how many words the the argument will require).
+In the example below we can use `/punish <target> <time> <reason>` and there must be at least 3 arguments after open command. 
+Setting a value of an argument key to `-1` will handle all the words/arguments at the end.
+
 
 >`/punish HelpChat 15min Example`
 
-> `Target = HelpChat`
-> `Time = 15min`
-> `Reason = Example`
+> `Target = HelpChat`<br />
+> `Time = 15min`<br />
+> `Reason = Example`<br />
 
-*Values specified in the command will be display when using that placeholder*
+*Values specified in the command will be display when using the argument's placeholder*
 
 **NOTE**: The `-1` can only be used as the last "arg" in your arg list in the config which means the arg spans from the start of the "reason" until the end of the string provided. 
-If you want the reason to only contain a specific amount of words change the value to: `reason: 1` (reason will be 1 word), `reason: 2` (reason will be 2 words).
+If you want the reason to only contain a specific amount of words change the value to: `reason: 1` (reason will be 1 word only), `reason: 2` (reason will be 2 words).
 
-If you add this "args" option to a menu, the menu will not open if the required arg amount is not provided with the command. You must also specify an "args_usage_message" to tell the person opening the menu the correct usage:
+If you add this `args` option to a menu, the menu will not open if the required amount of arguments is not provided in the command. You must also specify an `args_usage_message` to tell the person opening the menu the correct usage:
 (in this case being the correct punish command)
 > ```yaml
 > args_usage_message: "/punish <player> <time> <reason>"
 > ```
 
-The "args" section of the menu should be placed in the "menu-defining" section:
+The `args` section of the menu should be placed in the "menu-defining" section:
 > ```yaml
 > menu_title: '<name>'
 > open_command: <command>
@@ -41,20 +45,20 @@ The "args" section of the menu should be placed in the "menu-defining" section:
 > items:
 > ```
 
-Due to how arguments are parsed means you can have unlimited amount of them, to achieve this just add the argument you want to your args section of the menu and use that argument wherever you want in your menu. 
+Due to how arguments are parsed means you can have unlimited amount of them, to achieve this just add the argument you want to your `args` section of the menu and use that argument wherever you want in your menu. <br />
 **NOTE** By adding new arguments to the menu **-1** should always be the last argument
 > ```
 > args:
 >   target: 1
 >   time: 1
->   reason: 1 (Using spaces in your reason will not work with this example)
+>   reason: 1 # (Using spaces in your reason will not work with this example)
 >   silent: 1
 > ```
 Your new argument now being `{silent}`
 
 From here, you can use the new "arg" placeholders in any of your "click commands".
 
-**NOTE**: As of right now arg placeholders are not parsed in requirements. The only place they are parsed are in *material, display_name, lore* and *"click command"*
+**NOTE**: As of right now arg placeholders are not parsed in requirements. The only place they are parsed are in *material*, *display_name*, *lore* and *"click command"*.
 
 **Example:** (Punishment menu)
 > ```yaml
