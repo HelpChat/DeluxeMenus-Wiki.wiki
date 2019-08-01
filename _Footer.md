@@ -1,5 +1,9 @@
 - [Placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders)
-- [Materials](https://helpch.at/docs/1.12.2/org/bukkit/Material.html)
+- Materials:
+  - [1.8.8](https://helpch.at/docs/1.8.8/org/bukkit/Material.html)
+  - [1.12.2](https://helpch.at/docs/1.12.2/org/bukkit/Material.html)
+  - [1.13.2](https://helpch.at/docs/1.13.2/org/bukkit/Material.html)
+  - [Latest](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
 - [Enchantments](https://helpch.at/docs/1.12.2/org/bukkit/enchantments/Enchantment.html) (Be aware that some enchantments are not available on some items.)
 - [Dye Colors](https://helpch.at/docs/1.12.2/org/bukkit/DyeColor.html)
 - [Pattern Types](https://helpch.at/docs/1.12.2/org/bukkit/block/banner/PatternType.html)
