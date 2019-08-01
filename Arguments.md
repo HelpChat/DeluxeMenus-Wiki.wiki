@@ -14,9 +14,7 @@ Setting a value of an argument key to `-1` allows every arg to be included in th
 >`/punish HelpChat 15min Example`
 
 > `Target = HelpChat`
-
 > `Time = 15min`
-
 > `Reason = Example`
 
 *Values specified in the command will be display when using that placeholder*
