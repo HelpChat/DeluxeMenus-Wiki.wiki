@@ -1,3 +1,6 @@
+"Arguments" are a customization option which you can use within your menus, meaning it allows you to use specific "args" from a set command in that menu
+This feature was added in update **[1.12](https://www.spigotmc.org/resources/deluxemenus.11734/update?update=285768)** meaning they are only available on MC versions **1.12 and above**
+
 > ```yaml
 > args:
 >   target: 1
@@ -8,11 +11,11 @@ The keys in this config section are the placeholders and will be parsed when usi
 In the example below we can use "/punish <target> <time> <reason>" and there must be at least 3 arguments after open command. 
 Setting a value of an argument key to `-1` allows every arg to be included in that "arg".
 
-`/punish HelpChat 15min Example`
+>`/punish HelpChat 15min Example`
 
-`Target = HelpChat`
-`Time = 15min`
-`Reason = Example`
+> `Target = HelpChat`
+> `Time = 15min`
+> `Reason = Example`
 *Values specified in the command will be display when using that placeholder*
 
 **NOTE**: The `-1` can only be used as the last "arg" in your arg list in the config which means the arg spans from the start of the "reason" until the end of the string provided. 
