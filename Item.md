@@ -72,8 +72,7 @@ This option tells what material should be used for the item (The list of valid m
 > ```
 This corresponds with the material tag. It simply defines the data for any block or defines the damage value of an item. Wool is the most common example. You will need to find the data number using a page like [this][gamepedia]. However, Doing a simple google search, you should easily find data values for anything you need. Examples:  
 >`data: 1`  
->`data: 'placeholder-%player_item_in_hand_data%'` (or any other placeholder that returns a valid number) [![1.10.4+]][1.10.4 update]
-This option is used in MC version 1.13+ to defines the damage value ONLY.
+>`data: 'placeholder-%player_item_in_hand_data%'` (or any other placeholder that returns a valid number) This option is used in MC version 1.13+ to defines the damage value ONLY. [![1.10.4+]][1.10.4 update]
 
 ### Amount
 > ```yaml
@@ -82,16 +81,18 @@ This option is used in MC version 1.13+ to defines the damage value ONLY.
 This tag defines the amount of the item (for example 32)
 
 ### Dynamic_amount
+[![1.6.0+]][1.6.0 update]
 > ```yaml
 > dynamic_amount: '%placeholder%'
 > ```
-To set the amount using a placeholder. This is useful for doing things like a lobby selector. [![1.6.0+]][1.6.0 update]
+To set the amount using a placeholder. This is useful for doing things like a lobby selector.
 
 ### RGB
+[![1.11.0+]][1.11.0 update]
 > ```yaml
 > rgb: #,#,#
 > ```
-To set the RGB (Red, Green, Blue) to a leather armor. [![1.11.0+]][1.11.0 update]
+To set the RGB (Red, Green, Blue) to a leather armor.
 
 For example:
 
@@ -186,6 +187,7 @@ This tag will be the display name for the item. You can use [placeholders] and c
 This tag defines what will be shown in the lore area of the item. You can use [placeholders] and color/format codes in this area. You can add as many lines as minecraft allows.
 
 ### (Shift) Left/Middle/Right click Commands
+[![1.11.0+]][1.11.0 update]
 > ```yaml
 > # left_click_commands: or
 > # right_click_commands: or
@@ -231,6 +233,7 @@ Those tags are used TOGETHER with a normal tag, to change the behaviour of the c
 | `<chance=<chance>>` | set a chance to run the command.                                 |
 
 ### (Shift) Left/Middle/Right click Requirement
+[![1.11.0+]][1.11.0 update]
 > ```yaml
 > # left_click_requirement: or
 > # right_click_requirement: or
