@@ -1,5 +1,6 @@
 If you are on Minecraft v1.12.2 or below:
 - Replace item IDs with [1.12.2 Material Names](https://helpch.at/docs/1.12.2/org/bukkit/Material.html)
+
 If you are on Minecraft v1.13 or above:
 - Replace item IDs with [Material Names](https://helpch.at/docs/1.14/org/bukkit/Material.html) for your version
 - Remove data tags
