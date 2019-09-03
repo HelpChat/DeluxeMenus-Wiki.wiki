@@ -6,7 +6,7 @@
 > view_requirement:
 >   requirements:
 >     # You can define multiple requirements.
->     # Each requiremnt needs a unique name.
+>     # Each requirement needs a unique name.
 >     requirement_name:
 >       [requirement-type]
 >   # This can only be defined in open and
