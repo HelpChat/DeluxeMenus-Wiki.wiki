@@ -1,3 +1,5 @@
+# **This wiki is not supported anymore. Check our new [wiki](https://wiki.helpch.at/clips-plugins/deluxemenus)!**
+
 ## Options & Configurations
 The page is divided into 2 sections, [**GUI**](https://github.com/help-chat/DeluxeMenus/wiki/gui) options and then [**Item**](https://github.com/help-chat/DeluxeMenus/wiki/item) options. GUI options are what comes first in the configuration, and the Item options are for any items defined underneath the **"items:"** section of the GUI config.
 
